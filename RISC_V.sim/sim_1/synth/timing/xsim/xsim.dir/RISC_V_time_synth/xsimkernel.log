@@ -1,7 +1,0 @@
-Running: xsim.dir/RISC_V_time_synth/xsimk -simmode gui -wdb RISC_V_time_synth.wdb -simrunnum 0 -socket 38191
-Design successfully loaded
-Design Loading Memory Usage: 210568 KB (Peak: 212552 KB)
-Design Loading CPU Usage: 1210 ms
-Simulation completed
-Simulation Memory Usage: 357840 KB (Peak: 357840 KB)
-Simulation CPU Usage: 1290 ms
