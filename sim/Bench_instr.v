@@ -50,6 +50,7 @@ module Bench();
                 uut.PC,
                 uut.instr
             );
+            $display("rdId<= writeBackData x%0d <= %b",uut.rdId, uut.writeBackData);
          if (uut.fetch_flag) begin
              case (1'b1)
                 uut.isALUreg: $display("ALUreg rd=%d rs1=%d rs2=%d funct3=%b",uut.rdId, uut.rs1Id, uut.rs2Id, uut.funct3);

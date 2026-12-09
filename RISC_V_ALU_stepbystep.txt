@@ -1,0 +1,157 @@
+Time resolution is 1 ps
+-- init. clock is 0 --> fetch flag is zero. when the clock goes up the edge -> state is ready to fetch instruction
+time=1000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=0 instr=00000033
+rdId<= writeBackData x0 <= xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+--> state is 1 ->  decode instruction
+|time=2000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=0 instr=000000b3
+|rdId<= writeBackData x1 <= xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+|ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000 // ADD
+|
+|time=3000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=0 instr=000000b3
+|rdId<= writeBackData x1 <= xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+|ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+
+--> we rise the clock -> ready for EXEC, we don t fetch
+--> the register x1 = 001 (rd) becomes 0 as we added two zeros  
+|time=4000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=0 instr=000000b3
+|rdId<= writeBackData x1 <= 00000000000000000000000000000000
+|
+|time=5000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=0 instr=000000b3
+|rdId<= writeBackData x1 <= 00000000000000000000000000000000
+
+->state is ready for fetch instr again. after exec program counter moves up to the next instruction
+|time=6000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=1 instr=000000b3
+|rdId<= writeBackData x1 <= 00000000000000000000000000000000
+|
+|time=7000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=1 instr=000000b3
+|rdId<= writeBackData x1 <= 00000000000000000000000000000000
+
+--> we have instruction, we decode 
+|time=8000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=1 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|ALUimm rd= 1 rs1= 1 imm=1 funct3=000 // add imm
+|
+|time=9000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=1 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+
+	LED 0 ON
+--> execute instruction
+--> we add x1 data + imm = rs1 + 1 = 1
+--> rd is x1 = 0+1 = 1
+|time=10000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=1 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|
+|time=11000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=1 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|LEDS = 0000000000000001 // leds change so we record it leds hold the data we changed
+
+--> after exec, back to fetching instruction, pc goes up to the next one
+|time=12000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|
+|time=13000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+
+|time=14000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=2 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+|
+|time=15000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=2 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000001
+|ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+
+	LED 1 ON
+|time=16000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000010
+|
+|time=17000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000010
+|LEDS = 0000000000000010
+
+|time=18000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000010
+|
+|time=19000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000010
+
+|time=20000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=3 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000010
+|ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+|time=21000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=3 instr=00108093
+|rdId<= writeBackData x1 <= 00000000000000000000000000000010
+|ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+
+	LED 0 and LED 1 ON
+time=22000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+time=23000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+LEDS = 0000000000000011
+
+time=24000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+time=25000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+
+time=26000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=4 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=27000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=4 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+
+	LED 2 ON
+time=28000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+time=29000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+LEDS = 0000000000000100
+
+time=30000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=5 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+time=31000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=5 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+
+	NO MORE LEDS ON
+time=32000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=5 instr=0000a103
+rdId<= writeBackData x2 <= 00000000000000000000000000000000
+LOAD // load instruction not defined yet 
+time=33000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=5 instr=0000a103
+rdId<= writeBackData x2 <= 00000000000000000000000000000000
+LOAD
+
+time=34000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=5 instr=0000a103
+rdId<= writeBackData x2 <= 00000000000000000000000000000000
+time=35000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=5 instr=0000a103
+rdId<= writeBackData x2 <= 00000000000000000000000000000000
+
+time=36000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=6 instr=0000a103
+rdId<= writeBackData x2 <= 00000000000000000000000000000000
+time=37000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=6 instr=0000a103
+rdId<= writeBackData x2 <= 00000000000000000000000000000000
+
+time=38000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=6 instr=0020a023
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+STORE // store instruction not defined yet 
+time=39000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=6 instr=0020a023
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+STORE
+
+time=40000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=6 instr=0020a023
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+time=41000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=6 instr=0020a023
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+
+time=42000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=7 instr=0020a023
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+time=43000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=7 instr=0020a023
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+
+time=44000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 PC=7 instr=00100073
+rdId<= writeBackData x0 <= 00000000000000000000000000000101
+SYSTEM  // --> system means halt
+//end
+$finish called at time : 44 ns : File "/home/maria/RISC_V/sim/Bench_instr.v" Line 69
+

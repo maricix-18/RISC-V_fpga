@@ -23,7 +23,7 @@
 module RISC_V(
     input  clk,         // system clock 
     input  reset,      // reset button
-    output [15:0] led, // system LEDs - 16
+    output reg [15:0] led, // system LEDs - 16
     
     input RsRx, // uart receive
     output RsTx // uart transmit
@@ -38,7 +38,7 @@ module RISC_V(
    
      // Clock work - Divide clock frequency by 2^21
    Clockworks #( // # - adds a delay
-     .SLOW(21)
+     .SLOW(24)
    )myclockwork(
      .clk(clk),
      .reset(reset),
@@ -107,15 +107,30 @@ module RISC_V(
 /****************************************
               EXECUTE
 *****************************************/
-
-
-/****************************************
-              MEMACCESS
-*****************************************/
    // The registers bank
    reg [31:0] RegisterBank [0:31];
    
    reg [31:0] rs1,rs2; // two source registers for operation
+
+    wire [31:0] aluIn1 = rs1;
+    wire [31:0] aluIn2 = isALUreg ? rs2 : Iimm;
+    wire [31:0] aluOut;
+ 
+    ALU myalu(
+    .instr(instr),
+    .rs2(rs2),
+    .funct3(funct3),
+    .funct7(funct7),
+    .isALUreg(isALUreg),
+    .aluIn1(aluIn1),
+    .aluIn2(aluIn2),
+    .aluOut(aluOut)
+    );
+
+/****************************************
+              MEMORY
+*****************************************/
+  
    
 /****************************************
               WRiTEBACK
@@ -124,10 +139,9 @@ module RISC_V(
    wire [31:0] writeBackData;
    wire writeBackEn;
    
-   assign writeBackData = 0; // data to be written -> obtained from ALU
-   assign writeBackEn = 0;   // signal that data should be written (operation is over)
+   assign writeBackData = aluOut; // data to be written -> obtained from ALU
+   assign writeBackEn = (execute_flag && (isALUreg || isALUimm));   // signal that data should be written (operation is over)
    
-
 
 /****************************************
               PIPELINE - one cycle
@@ -140,9 +154,14 @@ module RISC_V(
         // nothing for now
         end else begin
             // write to indexed destination register the data
-            if (writeBackEn && rdId != 0)
+            if (writeBackEn && rdId != 0) begin
                 RegisterBank[rdId] <= writeBackData;
-            
+                
+                // For displaying what happens.
+	            if(rdId == 1) begin
+	                led <= writeBackData;
+                end
+            end
             // based on statemachine we populate registers
             if (fetch_flag) begin
                 rs1 <= RegisterBank[rs1Id];
@@ -160,6 +179,6 @@ module RISC_V(
     end
     
    // blink leds as instructions are read 
-   assign led = isSYSTEM ? 31 : (1 << state); //{PC[0],isALUreg,isALUimm,isStore,isLoad};
+   // assign led = isSYSTEM ? 31 : (1 << state); //{PC[0],isALUreg,isALUimm,isStore,isLoad};
    
 endmodule
