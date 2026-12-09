@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/maria/RISC_V/src/Fetch.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Fetch
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/maria/RISC_V/src/Decode.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Decode
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/maria/RISC_V/src/Clockworks.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Clockworks
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/maria/RISC_V/src/RISC_V.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RISC_V
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/maria/RISC_V/sim/Bench_instr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Bench

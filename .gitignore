@@ -1,0 +1,24 @@
+# Vivado generated files
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.srcs/
+
+
+# Logs and simulation output
+*.jou
+*.log
+*.str
+*.wdb
+
+# Generated hardware outputs
+*.bit
+*.bin
+*.dcp
+
+# Operating-system files
+.DS_Store
+Thumbs.db

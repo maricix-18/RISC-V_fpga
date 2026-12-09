@@ -1,0 +1,3 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/maria/RISC_V/RISC_V.sim/sim_1/synth/func/xsim/RISC_V_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RISC_V
+INFO: [VRFC 10-311] analyzing module glbl

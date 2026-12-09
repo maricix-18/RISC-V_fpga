@@ -1,0 +1,84 @@
+Time resolution is 1 ps
+LEDS = 0000000000000001
+time=1000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=0 instr=00000033
+LEDS = 0000000000000010
+time=2000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=0 instr=000000b3
+ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+time=3000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=0 instr=000000b3
+ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+LEDS = 0000000000000100
+time=4000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=0 instr=000000b3
+time=5000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=0 instr=000000b3
+LEDS = 0000000000000001
+time=6000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=1 instr=000000b3
+time=7000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=1 instr=000000b3
+LEDS = 0000000000000010
+time=8000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=1 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=9000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=1 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+LEDS = 0000000000000100
+time=10000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=1 instr=00108093
+time=11000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=1 instr=00108093
+LEDS = 0000000000000001
+time=12000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+time=13000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+LEDS = 0000000000000010
+time=14000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=2 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=15000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=2 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+LEDS = 0000000000000100
+time=16000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+time=17000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=2 instr=00108093
+LEDS = 0000000000000001
+time=18000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+time=19000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+LEDS = 0000000000000010
+time=20000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=3 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=21000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=3 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+LEDS = 0000000000000100
+time=22000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+time=23000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=3 instr=00108093
+LEDS = 0000000000000001
+time=24000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+time=25000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+LEDS = 0000000000000010
+time=26000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=4 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=27000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=4 instr=00108093
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+LEDS = 0000000000000100
+time=28000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+time=29000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=4 instr=00108093
+LEDS = 0000000000000001
+time=30000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=5 instr=00108093
+time=31000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=5 instr=00108093
+LEDS = 0000000000000010
+time=32000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=5 instr=0000a103
+LOAD
+time=33000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=5 instr=0000a103
+LOAD
+LEDS = 0000000000000100
+time=34000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=5 instr=0000a103
+time=35000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=5 instr=0000a103
+LEDS = 0000000000000001
+time=36000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=6 instr=0000a103
+time=37000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=6 instr=0000a103
+LEDS = 0000000000000010
+time=38000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=6 instr=0020a023
+STORE
+time=39000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=1 PC=6 instr=0020a023
+STORE
+LEDS = 0000000000000100
+time=40000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=6 instr=0020a023
+time=41000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 PC=6 instr=0020a023
+LEDS = 0000000000000001
+time=42000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=7 instr=0020a023
+time=43000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=1 PC=7 instr=0020a023
+LEDS = 0000000000011111
+time=44000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 PC=7 instr=00100073
+SYSTEM
+$finish called at time : 44 ns : File "/home/maria/RISC_V/sim/Bench_instr.v" Line 68

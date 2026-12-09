@@ -1,0 +1,6 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../tools/2026.2/data/rsb/busdef" --include "../../../../../RISC_V.srcs/sources_1/new" \
+"RISC_V_func_synth.v" \
+
+# Do not sort compile order
+nosort
