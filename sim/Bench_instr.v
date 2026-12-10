@@ -40,13 +40,14 @@ module Bench();
          // instruction decoding
 //         $display("time=%0t PC=%0d instr=%b", $time, uut.PC, uut.instr);
             $display(
-                "time=%0t clkn=%b resetn=%b state=%b fetch_flag=%b pc_flag=%b PC=%0d instr=%h",
+                "time=%0t clkn=%b resetn=%b state=%b fetch_flag=%b pc_flag=%b execute_flag=%b PC=%0d instr=%h",
                 $time,
                 uut.clkn,
                 uut.resetn,
                 uut.state,
                 uut.fetch_flag,
                 uut.pc_flag,
+                uut.execute_flag,
                 uut.PC,
                 uut.instr
             );

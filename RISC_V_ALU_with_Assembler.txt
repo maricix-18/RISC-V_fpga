@@ -1,0 +1,180 @@
+LEDS = 1000000000000000
+time=1000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=0 instr=00000033
+rdId<= writeBackData x0 <= xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+time=2000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=0 instr=00000033
+rdId<= writeBackData x0 <= xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ALUreg rd= 0 rs1= 0 rs2= 0 funct3=000
+time=3000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=0 instr=00000033
+rdId<= writeBackData x0 <= xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ALUreg rd= 0 rs1= 0 rs2= 0 funct3=000
+time=4000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=0 instr=00000033
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+time=5000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=0 instr=00000033
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+time=6000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=4 instr=00000033
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+time=7000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=4 instr=00000033
+rdId<= writeBackData x0 <= 00000000000000000000000000000000
+time=8000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=4 instr=000000b3
+rdId<= writeBackData x1 <= 00000000000000000000000000000000
+ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+time=9000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=4 instr=000000b3
+rdId<= writeBackData x1 <= 00000000000000000000000000000000
+ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+time=10000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=4 instr=000000b3
+rdId<= writeBackData x1 <= 00000000000000000000000000000000
+time=11000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=4 instr=000000b3
+rdId<= writeBackData x1 <= 00000000000000000000000000000000
+LEDS = 0000000000000000
+time=12000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=000000b3
+rdId<= writeBackData x1 <= 00000000000000000000000000000000
+time=13000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=000000b3
+rdId<= writeBackData x1 <= 00000000000000000000000000000000
+time=14000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=15000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=16000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+time=17000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+LEDS = 0000000000000001
+time=18000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+time=19000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+time=20000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=21000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=22000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000010
+time=23000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000010
+LEDS = 0000000000000010
+time=24000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=16 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000010
+time=25000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=16 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000010
+time=26000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=16 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000010
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=27000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=16 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000010
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=28000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=16 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+time=29000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=16 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+LEDS = 0000000000000011
+time=30000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=20 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+time=31000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=20 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+time=32000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=20 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=33000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=20 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000011
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=34000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=20 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+time=35000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=20 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+LEDS = 0000000000000100
+time=36000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=24 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+time=37000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=24 instr=00108093
+rdId<= writeBackData x1 <= 00000000000000000000000000000100
+time=38000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=24 instr=00008133
+rdId<= writeBackData x2 <= 00000000000000000000000000000110
+ALUreg rd= 2 rs1= 1 rs2= 0 funct3=000
+time=39000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=24 instr=00008133
+rdId<= writeBackData x2 <= 00000000000000000000000000000110
+ALUreg rd= 2 rs1= 1 rs2= 0 funct3=000
+time=40000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=24 instr=00008133
+rdId<= writeBackData x2 <= 00000000000000000000000000000100
+time=41000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=24 instr=00008133
+rdId<= writeBackData x2 <= 00000000000000000000000000000100
+time=42000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=28 instr=00008133
+rdId<= writeBackData x2 <= 00000000000000000000000000000100
+time=43000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=28 instr=00008133
+rdId<= writeBackData x2 <= 00000000000000000000000000000100
+time=44000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=28 instr=002081b3
+rdId<= writeBackData x3 <= 00000000000000000000000000000100
+ALUreg rd= 3 rs1= 1 rs2= 2 funct3=000
+time=45000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=28 instr=002081b3
+rdId<= writeBackData x3 <= 00000000000000000000000000000100
+ALUreg rd= 3 rs1= 1 rs2= 2 funct3=000
+time=46000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=28 instr=002081b3
+rdId<= writeBackData x3 <= 00000000000000000000000000001000
+time=47000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=28 instr=002081b3
+rdId<= writeBackData x3 <= 00000000000000000000000000001000
+time=48000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=32 instr=002081b3
+rdId<= writeBackData x3 <= 00000000000000000000000000001000
+time=49000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=32 instr=002081b3
+rdId<= writeBackData x3 <= 00000000000000000000000000001000
+time=50000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=32 instr=0031d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000000
+ALUimm rd= 3 rs1= 3 imm=3 funct3=101
+time=51000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=32 instr=0031d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000000
+ALUimm rd= 3 rs1= 3 imm=3 funct3=101
+time=52000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=32 instr=0031d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000001
+time=53000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=32 instr=0031d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000001
+time=54000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=36 instr=0031d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000001
+time=55000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=36 instr=0031d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000001
+time=56000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=36 instr=01f19193
+rdId<= writeBackData x3 <= 00000000000000000000000000000000
+ALUimm rd= 3 rs1= 3 imm=31 funct3=001
+time=57000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=36 instr=01f19193
+rdId<= writeBackData x3 <= 00000000000000000000000000000000
+ALUimm rd= 3 rs1= 3 imm=31 funct3=001
+time=58000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=36 instr=01f19193
+rdId<= writeBackData x3 <= 10000000000000000000000000000000
+time=59000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=36 instr=01f19193
+rdId<= writeBackData x3 <= 10000000000000000000000000000000
+time=60000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=40 instr=01f19193
+rdId<= writeBackData x3 <= 10000000000000000000000000000000
+time=61000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=40 instr=01f19193
+rdId<= writeBackData x3 <= 10000000000000000000000000000000
+time=62000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=40 instr=4051d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000000
+ALUimm rd= 3 rs1= 3 imm=1029 funct3=101
+time=63000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=40 instr=4051d193
+rdId<= writeBackData x3 <= 00000000000000000000000000000000
+ALUimm rd= 3 rs1= 3 imm=1029 funct3=101
+time=64000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=40 instr=4051d193
+rdId<= writeBackData x3 <= 00000100000000000000000000000000
+time=65000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=40 instr=4051d193
+rdId<= writeBackData x3 <= 00000100000000000000000000000000
+time=66000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=44 instr=4051d193
+rdId<= writeBackData x3 <= 00000100000000000000000000000000
+time=67000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=44 instr=4051d193
+rdId<= writeBackData x3 <= 00000100000000000000000000000000
+time=68000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=44 instr=01a1d093
+rdId<= writeBackData x1 <= 00000000000000000000000000100000
+ALUimm rd= 1 rs1= 3 imm=26 funct3=101
+time=69000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=44 instr=01a1d093
+rdId<= writeBackData x1 <= 00000000000000000000000000100000
+ALUimm rd= 1 rs1= 3 imm=26 funct3=101
+time=70000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=44 instr=01a1d093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+time=71000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=44 instr=01a1d093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+LEDS = 0000000000000001
+time=72000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=48 instr=01a1d093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+time=73000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=48 instr=01a1d093
+rdId<= writeBackData x1 <= 00000000000000000000000000000001
+time=74000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=48 instr=00100073
+rdId<= writeBackData x0 <= 00000100000000000000000000000001
+SYSTEM

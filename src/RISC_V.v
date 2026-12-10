@@ -45,7 +45,7 @@ module RISC_V(
      .clkn(clkn),
      .resetn(resetn)
    );
-    
+   
 /****************************************
               FETCH
 *****************************************/    
@@ -140,39 +140,39 @@ module RISC_V(
    wire writeBackEn;
    
    assign writeBackData = aluOut; // data to be written -> obtained from ALU
-   assign writeBackEn = (execute_flag && (isALUreg || isALUimm));   // signal that data should be written (operation is over)
+   assign writeBackEn = execute_flag && (isALUreg || isALUimm);   // signal that data should be written (operation is over)
    
 
 /****************************************
               PIPELINE - one cycle
 *****************************************/
-    assign pc_flag = !isSYSTEM;
-
+    assign pc_flag = execute_flag && !isSYSTEM;
+    initial led = 16'h8000;
     // call instruction through program counter
     always @(posedge clkn) begin
+
         if(!resetn) begin 
-        // nothing for now
+        // reset registers and leds
+            rs1 <= 32'd0;
+            rs2 <= 32'd0;
+            led <= 16'd0;
+       
         end else begin
             // write to indexed destination register the data
             if (writeBackEn && rdId != 0) begin
                 RegisterBank[rdId] <= writeBackData;
                 
-                // For displaying what happens.
-	            if(rdId == 1) begin
-	                led <= writeBackData;
+                 //For displaying what happens.
+	            if(rdId == 1) begin // only print x1 register
+	              led <= writeBackData[15:0];
                 end
             end
             // based on statemachine we populate registers
             if (fetch_flag) begin
-                rs1 <= RegisterBank[rs1Id];
-                rs2 <= RegisterBank[rs2Id];
+                rs1 <= (rs1Id == 0) ? 32'd0 : RegisterBank[rs1Id];
+                rs2 <= (rs2Id == 0) ? 32'd0 : RegisterBank[rs2Id];
             end
-            if (execute_flag && !isSYSTEM) begin
-                /*HERE EXECUTE*/
-            // compute values based on operation 
-            // operations are func3 and func7
-            //store results in rd - destination register
-            end 
+         
             // writting to rd 0 has no effect - that is always zero
             // singal writeBackEn is asserted when writeBackData should be written into register rd
         end

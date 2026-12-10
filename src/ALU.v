@@ -8,14 +8,13 @@ module ALU(
 // I type (register-immediate): rd <- rs1 OP Iimm / isALUimm 
     input [31:0] instr,
     input [31:0] rs2, 
-    input [2:0]funct3,
+    input [2:0] funct3,
     input [6:0] funct7, // function -- from reference manual - distinguish if the op is imm
     input isALUreg,
     input [31:0] aluIn1, 
     input [31:0] aluIn2, // aluIn1 = rs1, aluIn2 = rs2 or Iimm 
     // !!!! aluin1 and aluin2 without a regiter size fuck up simulation -> Without a width, each input is one bit. 
     output reg [31:0] aluOut
-    
     );
     
     /*

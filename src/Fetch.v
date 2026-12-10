@@ -26,14 +26,42 @@ module Fetch(
         serve much purpose than to be used in simulations. These blocks are 
         primarily used to initialize variables and drive design ports with 
         specific values*/
-    initial begin
-        // load instruction set from a header file
-        `include "InstructionSet.vh"
-         state = FETCH_INSTR; //--> initialise state, for simulation only
-    end
+//    initial begin
+//        // load instruction set from a header file
+//        `include "InstructionSet.vh"
+//      state = FETCH_INSTR; //--> initialise state, for simulation only
+//    end
     
+    //  Instead of translating each binary, use an assmebler to do that for you
+    // this is given by Bruno Levy.
+    `include "riscv_assembly.v"
+    
+    initial begin
+        state = FETCH_INSTR;
+        PC = 0;
+        instr = 32'b0000000_00000_00000_000_00000_0110011;
+        
+        memPC = 0;
+        
+        ADD(x0,x0,x0);
+        ADD(x1,x0,x0);
+        ADDI(x1,x1,1);
+        ADDI(x1,x1,1);
+        ADDI(x1,x1,1);
+        ADDI(x1,x1,1);
+        ADD(x2,x1,x0);
+        ADD(x3,x1,x2);
+        SRLI(x3,x3,3);
+        SLLI(x3,x3,31);
+        SRAI(x3,x3,5);
+        SRLI(x1,x3,26);
+        EBREAK();
+       
+    end 
+
+
     assign fetch_flag = (state == FETCH_REGS); // 1 = yes
-    assign execute_flag = (state == EXECUTE); // 1= yes
+    assign execute_flag = (state == EXECUTE); // 1 = yes
     
      // create a state machine --> this uses the same clock from the pipeline
      always @(posedge clk) begin
@@ -44,13 +72,21 @@ module Fetch(
         end else begin
 	       case(state)
 	           FETCH_INSTR: begin
+	               instr <= MEM[PC[31:2]]; // fetch instruction address
 	               state <= FETCH_REGS; // signal to fetch source register  
-	               instr <= MEM[PC];  // fetch instruction
+	               //instr <= MEM[PC];  // fetch instruction index
 	           end     
 	           FETCH_REGS:  state <= EXECUTE; // instruction and registers are ready for aLU execution
 	                       // execute_flag becomes ready to execute operations
 	           EXECUTE: begin // ready for next instruction
-	               if(pc_flag)  PC <= PC+1; // the program counter is only incremented if instruction is not SYSTEM aka break
+	               /*
+	                   if i want the address of the current instruction. Since each instruction is 32-bits long, it means that:
+                        to increment PC, we do PC <= PC + 4 (instead of PC <= PC + 1 as before)
+	               */
+	               if(pc_flag) PC <= PC+4;
+	               // PC <= PC+1; // the program counter is only incremented if instruction is not SYSTEM aka break
+	               // PC -> index of the current instruction. 
+	               
 	               state <= FETCH_INSTR; // ready for next instruction
 	           end
 	       endcase
