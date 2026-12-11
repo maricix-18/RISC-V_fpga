@@ -57,6 +57,10 @@ module RISC_V(
     wire pc_flag;
     wire execute_flag;
     
+    // for jump instructions
+    wire [31:0] nextPC;
+    wire jump_flag;
+    
     Fetch myfetch (
         .clk(clkn),
         .reset(resetn),
@@ -65,7 +69,9 @@ module RISC_V(
         .instr(instr),
         .state(state),
         .fetch_flag(fetch_flag),
-        .execute_flag(execute_flag)
+        .execute_flag(execute_flag),
+        .nextPC(nextPC),
+        .jump_flag(jump_flag)
     );
 
 /****************************************
@@ -139,15 +145,31 @@ module RISC_V(
    wire [31:0] writeBackData;
    wire writeBackEn;
    
-   assign writeBackData = aluOut; // data to be written -> obtained from ALU
-   assign writeBackEn = execute_flag && (isALUreg || isALUimm);   // signal that data should be written (operation is over)
+   // for basic operations 
+//   assign writeBackData = aluOut; // data to be written -> obtained from ALU
+//   assign writeBackEn = execute_flag && (isALUreg || isALUimm);   // signal that data should be written (operation is over)
    
+   // to implement jump instructions
+   assign writeBackData = (isJAL || isJALR) ? (PC + 4) : aluOut; // PC + 4 instead of aluout for jumps 
+   assign writeBackEn = execute_flag && (isALUreg || isALUimm || isJAL || isJALR );   // signal that data should be written (operation is over)
 
 /****************************************
               PIPELINE - one cycle
 *****************************************/
+    // jump instructions--> out side block to not create race condition
+     /*
+    is (isJAL) nextPC = PC+Jimm
+    else if (isJALR) nextPC = rs1 + Iimm
+    else nextPC = PC + 4 // normal increment
+    */
+    // reorganise this series to create a jump flag for fetch --> and only increment pc with nextPC if jump, otherwise normal increment
+    assign jump_flag = isJAL || isJALR;
+    assign nextPC = isJAL ? Jimm + PC : ((rs1 + Iimm) & 32'hFFFFFFFE); // JALR target address --> clear the lowest address bit
+    
     assign pc_flag = execute_flag && !isSYSTEM;
-    initial led = 16'h8000;
+    
+    //initial led = 16'h8000;
+    
     // call instruction through program counter
     always @(posedge clkn) begin
 
@@ -172,7 +194,7 @@ module RISC_V(
                 rs1 <= (rs1Id == 0) ? 32'd0 : RegisterBank[rs1Id];
                 rs2 <= (rs2Id == 0) ? 32'd0 : RegisterBank[rs2Id];
             end
-         
+           
             // writting to rd 0 has no effect - that is always zero
             // singal writeBackEn is asserted when writeBackData should be written into register rd
         end

@@ -1,0 +1,1918 @@
+Time resolution is 1 ps
+time=1000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=0 instr=00000033 jump_flag=0 nextPC=X
+time=2000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=0 instr=00000033 jump_flag=0 nextPC=X
+ALUreg rd= 0 rs1= 0 rs2= 0 funct3=000
+time=3000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=0 instr=00000033 jump_flag=0 nextPC=X
+ALUreg rd= 0 rs1= 0 rs2= 0 funct3=000
+time=4000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=0 instr=00000033 jump_flag=0 nextPC=0
+time=5000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=0 instr=00000033 jump_flag=0 nextPC=0
+time=6000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=4 instr=00000033 jump_flag=0 nextPC=0
+time=7000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=4 instr=00000033 jump_flag=0 nextPC=0
+time=8000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=4 instr=000000b3 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000000
+ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+time=9000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=4 instr=000000b3 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000000
+ALUreg rd= 1 rs1= 0 rs2= 0 funct3=000
+time=10000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=4 instr=000000b3 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000000
+time=11000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=4 instr=000000b3 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000000
+time=12000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=000000b3 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000000
+time=13000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=000000b3 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000000
+time=14000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=15000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=16000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+time=17000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+LEDS = 0000000000000001
+time=18000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+time=19000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+time=20000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=21000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=22000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=23000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=24000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=25000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=26000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=27000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=28000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000010
+time=29000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000010
+LEDS = 0000000000000010
+time=30000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000010
+time=31000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000010
+time=32000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=33000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=34000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=35000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=36000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=37000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=38000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=39000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=40000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000011
+time=41000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000011
+LEDS = 0000000000000011
+time=42000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000011
+time=43000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=2
+    writeBackData for x1 00000000000000000000000000000011
+time=44000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=45000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=46000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=47000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=48000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=49000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=50000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=51000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=52000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000100
+time=53000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000100
+LEDS = 0000000000000100
+time=54000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000100
+time=55000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000100
+time=56000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=57000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=58000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=59000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=60000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=61000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=62000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=63000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=64000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000101
+time=65000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000101
+LEDS = 0000000000000101
+time=66000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000101
+time=67000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=4
+    writeBackData for x1 00000000000000000000000000000101
+time=68000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=69000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=70000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=71000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=72000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=73000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=74000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=75000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=76000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000110
+time=77000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000110
+LEDS = 0000000000000110
+time=78000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000110
+time=79000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000110
+time=80000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=81000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=82000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=83000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=84000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=85000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=86000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=87000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=88000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000111
+time=89000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000111
+LEDS = 0000000000000111
+time=90000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000111
+time=91000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=6
+    writeBackData for x1 00000000000000000000000000000111
+time=92000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=93000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=94000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=95000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=96000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=97000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=98000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=99000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=100000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001000
+time=101000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001000
+LEDS = 0000000000001000
+time=102000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001000
+time=103000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001000
+time=104000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=105000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=106000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=107000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=108000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=109000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=110000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=111000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=112000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001001
+time=113000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001001
+LEDS = 0000000000001001
+time=114000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001001
+time=115000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=8
+    writeBackData for x1 00000000000000000000000000001001
+time=116000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=117000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=118000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=119000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=120000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=121000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=122000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=123000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=124000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001010
+time=125000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001010
+LEDS = 0000000000001010
+time=126000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001010
+time=127000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001010
+time=128000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=129000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=130000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=131000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=132000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=133000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=134000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=135000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=136000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001011
+time=137000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001011
+LEDS = 0000000000001011
+time=138000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001011
+time=139000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=10
+    writeBackData for x1 00000000000000000000000000001011
+time=140000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=141000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=142000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=143000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=144000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=145000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=146000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=147000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=148000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001100
+time=149000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001100
+LEDS = 0000000000001100
+time=150000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001100
+time=151000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001100
+time=152000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=153000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=154000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=155000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=156000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=157000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=158000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=159000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=160000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001101
+time=161000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001101
+LEDS = 0000000000001101
+time=162000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001101
+time=163000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=12
+    writeBackData for x1 00000000000000000000000000001101
+time=164000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=165000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=166000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=167000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=168000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=169000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=170000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=171000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=172000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001110
+time=173000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001110
+LEDS = 0000000000001110
+time=174000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001110
+time=175000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001110
+time=176000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=177000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=178000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=179000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=180000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=181000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=182000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=183000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=184000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001111
+time=185000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001111
+LEDS = 0000000000001111
+time=186000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001111
+time=187000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=14
+    writeBackData for x1 00000000000000000000000000001111
+time=188000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=189000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=190000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=191000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=192000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=193000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=194000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=195000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=196000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010000
+time=197000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010000
+LEDS = 0000000000010000
+time=198000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010000
+time=199000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010000
+time=200000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=201000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=202000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=203000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=204000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=205000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=206000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=207000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=208000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010001
+time=209000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010001
+LEDS = 0000000000010001
+time=210000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010001
+time=211000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=16
+    writeBackData for x1 00000000000000000000000000010001
+time=212000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=213000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=214000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=215000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=216000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=217000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=218000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=219000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=220000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010010
+time=221000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010010
+LEDS = 0000000000010010
+time=222000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010010
+time=223000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010010
+time=224000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=225000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=226000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=227000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=228000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=229000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=230000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=231000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=232000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010011
+time=233000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010011
+LEDS = 0000000000010011
+time=234000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010011
+time=235000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=18
+    writeBackData for x1 00000000000000000000000000010011
+time=236000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=237000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=238000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=239000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=240000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=241000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=242000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=243000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=244000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010100
+time=245000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010100
+LEDS = 0000000000010100
+time=246000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010100
+time=247000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010100
+time=248000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=249000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=250000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=251000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=252000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=253000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=254000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=255000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=256000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010101
+time=257000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010101
+LEDS = 0000000000010101
+time=258000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010101
+time=259000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=20
+    writeBackData for x1 00000000000000000000000000010101
+time=260000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=261000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=262000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=263000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=264000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=265000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=266000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=267000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=268000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010110
+time=269000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010110
+LEDS = 0000000000010110
+time=270000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010110
+time=271000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010110
+time=272000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=273000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=274000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=275000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=276000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=277000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=278000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=279000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=280000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010111
+time=281000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010111
+LEDS = 0000000000010111
+time=282000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010111
+time=283000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=22
+    writeBackData for x1 00000000000000000000000000010111
+time=284000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=285000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=286000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=287000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=288000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=289000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=290000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=291000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=292000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011000
+time=293000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011000
+LEDS = 0000000000011000
+time=294000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011000
+time=295000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011000
+time=296000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=297000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=298000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=299000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=300000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=301000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=302000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=303000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=304000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011001
+time=305000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011001
+LEDS = 0000000000011001
+time=306000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011001
+time=307000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=24
+    writeBackData for x1 00000000000000000000000000011001
+time=308000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=309000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=310000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=311000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=312000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=313000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=314000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=315000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=316000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011010
+time=317000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011010
+LEDS = 0000000000011010
+time=318000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011010
+time=319000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011010
+time=320000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=321000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=322000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=323000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=324000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=325000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=326000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=327000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=328000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011011
+time=329000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011011
+LEDS = 0000000000011011
+time=330000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011011
+time=331000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=26
+    writeBackData for x1 00000000000000000000000000011011
+time=332000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=333000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=334000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=335000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=336000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=337000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=338000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=339000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=340000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011100
+time=341000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011100
+LEDS = 0000000000011100
+time=342000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011100
+time=343000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011100
+time=344000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=345000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=346000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=347000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=348000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=349000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=350000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=351000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=352000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011101
+time=353000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011101
+LEDS = 0000000000011101
+time=354000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011101
+time=355000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=28
+    writeBackData for x1 00000000000000000000000000011101
+time=356000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=357000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=358000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=359000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=360000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=361000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=362000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=363000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=364000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011110
+time=365000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011110
+LEDS = 0000000000011110
+time=366000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011110
+time=367000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011110
+time=368000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=369000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=370000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=371000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=372000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=373000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=374000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=375000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=376000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011111
+time=377000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011111
+LEDS = 0000000000011111
+time=378000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011111
+time=379000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=30
+    writeBackData for x1 00000000000000000000000000011111
+time=380000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=381000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=382000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=383000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=384000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=385000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=386000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=387000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=388000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100000
+time=389000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100000
+LEDS = 0000000000100000
+time=390000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100000
+time=391000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100000
+time=392000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=393000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=394000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=395000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=396000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=397000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=398000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=399000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=400000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100001
+time=401000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100001
+LEDS = 0000000000100001
+time=402000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100001
+time=403000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=32
+    writeBackData for x1 00000000000000000000000000100001
+time=404000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=405000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=406000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=407000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=408000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=409000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=410000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=411000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=412000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100010
+time=413000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100010
+LEDS = 0000000000100010
+time=414000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100010
+time=415000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100010
+time=416000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=417000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=418000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=419000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=420000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=421000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=422000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=423000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=424000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100011
+time=425000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100011
+LEDS = 0000000000100011
+time=426000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100011
+time=427000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=34
+    writeBackData for x1 00000000000000000000000000100011
+time=428000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=429000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=430000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=431000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=432000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=433000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=434000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=435000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=436000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100100
+time=437000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100100
+LEDS = 0000000000100100
+time=438000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100100
+time=439000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100100
+time=440000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=441000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=442000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=443000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=444000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=445000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=446000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=447000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=448000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100101
+time=449000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100101
+LEDS = 0000000000100101
+time=450000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100101
+time=451000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=36
+    writeBackData for x1 00000000000000000000000000100101
+time=452000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=453000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=454000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=455000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=456000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=457000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=458000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=459000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=460000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100110
+time=461000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100110
+LEDS = 0000000000100110
+time=462000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100110
+time=463000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100110
+time=464000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=465000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=466000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=467000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=468000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=469000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=470000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=471000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=472000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100111
+time=473000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100111
+LEDS = 0000000000100111
+time=474000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100111
+time=475000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=38
+    writeBackData for x1 00000000000000000000000000100111
+time=476000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=477000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=478000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=479000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=480000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=481000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=482000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=483000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=484000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101000
+time=485000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101000
+LEDS = 0000000000101000
+time=486000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101000
+time=487000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101000
+time=488000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=489000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=490000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=491000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=492000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=493000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=494000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=495000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=496000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101001
+time=497000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101001
+LEDS = 0000000000101001
+time=498000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101001
+time=499000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=40
+    writeBackData for x1 00000000000000000000000000101001
+time=500000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=501000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=502000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=503000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=504000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=505000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=506000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=507000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=508000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101010
+time=509000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101010
+LEDS = 0000000000101010
+time=510000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101010
+time=511000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101010
+time=512000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=513000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=514000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=515000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=516000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=517000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=518000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=519000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=520000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101011
+time=521000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101011
+LEDS = 0000000000101011
+time=522000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101011
+time=523000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=42
+    writeBackData for x1 00000000000000000000000000101011
+time=524000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=525000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=526000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=527000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=528000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=529000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=530000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=531000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=532000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101100
+time=533000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101100
+LEDS = 0000000000101100
+time=534000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101100
+time=535000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101100
+time=536000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=537000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=538000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=539000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=540000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=541000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=542000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=543000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=544000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101101
+time=545000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101101
+LEDS = 0000000000101101
+time=546000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101101
+time=547000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=44
+    writeBackData for x1 00000000000000000000000000101101
+time=548000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=549000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=550000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=551000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=552000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=553000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=554000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=555000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=556000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101110
+time=557000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101110
+LEDS = 0000000000101110
+time=558000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101110
+time=559000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101110
+time=560000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=561000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=562000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=563000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=564000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=565000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=566000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=567000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=568000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101111
+time=569000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101111
+LEDS = 0000000000101111
+time=570000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101111
+time=571000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=46
+    writeBackData for x1 00000000000000000000000000101111
+time=572000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=573000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=574000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=575000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=576000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=577000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=578000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=579000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=580000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110000
+time=581000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110000
+LEDS = 0000000000110000
+time=582000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110000
+time=583000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110000
+time=584000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=585000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=586000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=587000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=588000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=589000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=590000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=591000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=592000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110001
+time=593000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110001
+LEDS = 0000000000110001
+time=594000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110001
+time=595000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=48
+    writeBackData for x1 00000000000000000000000000110001
+time=596000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=597000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=598000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=599000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=600000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=601000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=602000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=603000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=604000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110010
+time=605000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110010
+LEDS = 0000000000110010
+time=606000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110010
+time=607000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110010
+time=608000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=609000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=610000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=611000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=612000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=613000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=614000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=615000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=616000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110011
+time=617000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110011
+LEDS = 0000000000110011
+time=618000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110011
+time=619000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=50
+    writeBackData for x1 00000000000000000000000000110011
+time=620000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=621000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=622000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=623000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=624000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=625000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=626000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=627000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=628000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110100
+time=629000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110100
+LEDS = 0000000000110100
+time=630000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110100
+time=631000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110100
+time=632000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=633000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=634000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=635000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=636000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=637000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=638000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=639000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=640000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110101
+time=641000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110101
+LEDS = 0000000000110101
+time=642000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110101
+time=643000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=52
+    writeBackData for x1 00000000000000000000000000110101
+time=644000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=645000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=646000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=647000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=648000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=649000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=650000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=651000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=652000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110110
+time=653000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110110
+LEDS = 0000000000110110
+time=654000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110110
+time=655000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110110
+time=656000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=657000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=658000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=659000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=660000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=661000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=662000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=663000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=664000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110111
+time=665000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110111
+LEDS = 0000000000110111
+time=666000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110111
+time=667000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=54
+    writeBackData for x1 00000000000000000000000000110111
+time=668000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=669000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=670000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=671000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=672000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=673000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=674000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=675000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=676000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111000
+time=677000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111000
+LEDS = 0000000000111000
+time=678000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111000
+time=679000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111000
+time=680000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=681000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=682000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=683000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=684000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=685000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=686000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=687000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=688000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111001
+time=689000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111001
+LEDS = 0000000000111001
+time=690000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111001
+time=691000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=56
+    writeBackData for x1 00000000000000000000000000111001
+time=692000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=693000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=694000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=695000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=696000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=697000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=698000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=699000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=700000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111010
+time=701000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111010
+LEDS = 0000000000111010
+time=702000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111010
+time=703000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111010
+time=704000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=705000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=706000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=707000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=708000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=709000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=710000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=711000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=712000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111011
+time=713000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111011
+LEDS = 0000000000111011
+time=714000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111011
+time=715000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=58
+    writeBackData for x1 00000000000000000000000000111011
+time=716000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=717000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=718000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=719000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=720000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=721000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=722000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=723000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=724000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111100
+time=725000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111100
+LEDS = 0000000000111100
+time=726000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111100
+time=727000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111100
+time=728000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=729000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=730000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=731000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=732000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=733000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=734000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=735000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=736000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111101
+time=737000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111101
+LEDS = 0000000000111101
+time=738000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111101
+time=739000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=60
+    writeBackData for x1 00000000000000000000000000111101
+time=740000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=741000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=742000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=743000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=744000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=745000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=746000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=747000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=748000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111110
+time=749000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111110
+LEDS = 0000000000111110
+time=750000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111110
+time=751000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111110
+time=752000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=753000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=754000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=755000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=756000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=757000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=758000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=759000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=760000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111111
+time=761000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111111
+LEDS = 0000000000111111
+time=762000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111111
+time=763000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=62
+    writeBackData for x1 00000000000000000000000000111111
+time=764000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=765000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=766000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=767000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=768000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=769000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=770000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=771000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=772000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000000
+time=773000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000000
+LEDS = 0000000001000000
+time=774000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000000
+time=775000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000000
+time=776000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=777000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=778000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=779000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=780000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=781000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=782000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=783000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=784000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000001
+time=785000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000001
+LEDS = 0000000001000001
+time=786000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000001
+time=787000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=64
+    writeBackData for x1 00000000000000000000000001000001
+time=788000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=789000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=790000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=791000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=792000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=793000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=794000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=795000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=796000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000010
+time=797000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000010
+LEDS = 0000000001000010
+time=798000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000010
+time=799000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000010
+time=800000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=801000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=802000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=803000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=804000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=805000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=806000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=807000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=808000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000011
+time=809000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000011
+LEDS = 0000000001000011
+time=810000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000011
+time=811000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=66
+    writeBackData for x1 00000000000000000000000001000011
+time=812000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=813000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=814000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=815000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=816000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=817000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=818000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=819000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=820000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000100
+time=821000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000100
+LEDS = 0000000001000100
+time=822000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000100
+time=823000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000100
+time=824000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=825000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=826000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=827000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=828000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=829000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=830000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=831000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=832000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000101
+time=833000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000101
+LEDS = 0000000001000101
+time=834000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000101
+time=835000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=68
+    writeBackData for x1 00000000000000000000000001000101
+time=836000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=837000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=838000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=839000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=840000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=841000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=842000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=843000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=844000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000110
+time=845000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000110
+LEDS = 0000000001000110
+time=846000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000110
+time=847000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000110
+time=848000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=849000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=850000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=851000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=852000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=853000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=854000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=855000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=856000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000111
+time=857000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000111
+LEDS = 0000000001000111
+time=858000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000111
+time=859000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=70
+    writeBackData for x1 00000000000000000000000001000111
+time=860000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=861000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=862000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=863000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=864000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=865000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=866000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=867000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=868000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001000
+time=869000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001000
+LEDS = 0000000001001000
+time=870000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001000
+time=871000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001000
+time=872000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=873000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=874000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=875000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=876000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=877000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=878000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=879000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=880000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001001
+time=881000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001001
+LEDS = 0000000001001001
+time=882000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001001
+time=883000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=72
+    writeBackData for x1 00000000000000000000000001001001
+time=884000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=885000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=886000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=887000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=888000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=889000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=890000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=891000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=892000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001010
+time=893000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001010
+LEDS = 0000000001001010
+time=894000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001010
+time=895000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001010
+time=896000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=897000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=898000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=899000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=900000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=901000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=902000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=903000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=904000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001011
+time=905000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001011
+LEDS = 0000000001001011
+time=906000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001011
+time=907000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=74
+    writeBackData for x1 00000000000000000000000001001011
+time=908000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=909000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=910000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=911000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=912000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=913000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=914000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=915000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=916000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001100
+time=917000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001100
+LEDS = 0000000001001100
+time=918000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001100
+time=919000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001100
+time=920000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=921000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=922000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=923000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=924000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=925000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=926000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=927000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=928000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001101
+time=929000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001101
+LEDS = 0000000001001101
+time=930000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001101
+time=931000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=76
+    writeBackData for x1 00000000000000000000000001001101
+time=932000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=933000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=934000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=935000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=936000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=937000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=938000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=939000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=940000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001110
+time=941000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001110
+LEDS = 0000000001001110
+time=942000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001110
+time=943000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001110
+time=944000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=945000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=946000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=947000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=948000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=949000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=950000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=951000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=952000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001111
+time=953000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001111
+LEDS = 0000000001001111
+time=954000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001111
+time=955000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=78
+    writeBackData for x1 00000000000000000000000001001111
+time=956000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=957000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=958000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=959000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=960000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=961000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=962000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=963000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=964000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010000
+time=965000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010000
+LEDS = 0000000001010000
+time=966000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010000
+time=967000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010000
+time=968000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=969000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=970000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=971000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=972000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=973000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=974000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=975000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=976000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010001
+time=977000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010001
+LEDS = 0000000001010001
+time=978000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010001
+time=979000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=80
+    writeBackData for x1 00000000000000000000000001010001
+time=980000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=981000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=982000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=983000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=984000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=985000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=986000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=987000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=988000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=82
+    writeBackData for x1 00000000000000000000000001010010
+time=989000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=8 instr=00108093 jump_flag=0 nextPC=82
+    writeBackData for x1 00000000000000000000000001010010
+LEDS = 0000000001010010
+time=990000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=82
+    writeBackData for x1 00000000000000000000000001010010
+time=991000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=12 instr=00108093 jump_flag=0 nextPC=82
+    writeBackData for x1 00000000000000000000000001010010
+time=992000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=993000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+JAL
+time=994000 clkn=1 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=995000 clkn=0 resetn=1 state=10 fetch_flag=0 pc_flag=1 execute_flag=1 PC=12 instr=ffdff06f jump_flag=1 nextPC=8
+time=996000 clkn=1 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=997000 clkn=0 resetn=1 state=00 fetch_flag=0 pc_flag=0 execute_flag=0 PC=8 instr=ffdff06f jump_flag=1 nextPC=4
+time=998000 clkn=1 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+time=999000 clkn=0 resetn=1 state=01 fetch_flag=1 pc_flag=0 execute_flag=0 PC=8 instr=00108093 jump_flag=0 nextPC=0
+    writeBackData for x1 00000000000000000000000000000001
+ALUimm rd= 1 rs1= 1 imm=1 funct3=000
+$finish called at time : 1 us : File "/home/maria/RISC_V/sim/Bench_instr.v" Line 82
+

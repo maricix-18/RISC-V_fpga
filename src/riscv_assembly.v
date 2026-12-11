@@ -40,6 +40,7 @@
 //     pre-shifted constant, unlike in GNU assembly
 
 integer memPC;
+integer L0_; // declare the jump by label 0
 //initial memPC = 0;
 
 /***************************************************************************/

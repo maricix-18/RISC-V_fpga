@@ -9,8 +9,8 @@ module Decode(
     output isALUreg,
     output isALUimm,
     output isBranch,
-    output isJALR,
-    output isJAL,
+    output isJALR,// jump and link register -->  the current PC can be written to a register 
+    output isJAL, // jump and link 
     output isAUIPC,
     output isLUI,
     output isLoad,

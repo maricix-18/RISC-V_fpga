@@ -40,7 +40,7 @@ module Bench();
          // instruction decoding
 //         $display("time=%0t PC=%0d instr=%b", $time, uut.PC, uut.instr);
             $display(
-                "time=%0t clkn=%b resetn=%b state=%b fetch_flag=%b pc_flag=%b execute_flag=%b PC=%0d instr=%h",
+                "time=%0t clkn=%b resetn=%b state=%b fetch_flag=%b pc_flag=%b execute_flag=%b PC=%0d instr=%h jump_flag=%b nextPC=%0d",
                 $time,
                 uut.clkn,
                 uut.resetn,
@@ -49,9 +49,12 @@ module Bench();
                 uut.pc_flag,
                 uut.execute_flag,
                 uut.PC,
-                uut.instr
+                uut.instr,
+                uut.jump_flag,
+                uut.nextPC
             );
-            $display("rdId<= writeBackData x%0d <= %b",uut.rdId, uut.writeBackData);
+         if (uut.rdId)   $display("    writeBackData for x1 %b",uut.writeBackData);
+          
          if (uut.fetch_flag) begin
              case (1'b1)
                 uut.isALUreg: $display("ALUreg rd=%d rs1=%d rs2=%d funct3=%b",uut.rdId, uut.rs1Id, uut.rs2Id, uut.funct3);

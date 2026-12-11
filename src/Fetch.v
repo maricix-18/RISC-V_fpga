@@ -11,7 +11,11 @@ module Fetch(
     output reg [0:1] state, // which step the processor is at
     
     output fetch_flag, // fetch register flag
-    output execute_flag // execute flag
+    output execute_flag, // execute flag
+    
+    // for jump statements
+   input [31:0] nextPC,
+   input jump_flag
 );
         
     // 32 bit intruction set: registers for intr memory  
@@ -40,12 +44,20 @@ module Fetch(
         state = FETCH_INSTR;
         PC = 0;
         instr = 32'b0000000_00000_00000_000_00000_0110011;
-        
+        L0_ = 8;
         memPC = 0;
-        
+            /* we need to specify with this particular assembler the value of L0 label. 
+            as we set the label after the first instruction is points to the beginning of RAM x0 + 4 (one 32 bit word)
+            --For longer programs with many labels, you can let the labels uninitialized (integer L0_;)
+             then the first time you run the program, it will compute and display the values to be used for the labels. 
+              
+            */
         ADD(x0,x0,x0);
         ADD(x1,x0,x0);
+        Label(L0_); // l0 is 8
         ADDI(x1,x1,1);
+        JAL(x0,LabelRef(L0_)); // LabelRef() function computes the label's offset relative to the current program counter.
+        // program doesn t go beyong this point keeps going back one step and increment x1
         ADDI(x1,x1,1);
         ADDI(x1,x1,1);
         ADDI(x1,x1,1);
@@ -56,7 +68,7 @@ module Fetch(
         SRAI(x3,x3,5);
         SRLI(x1,x3,26);
         EBREAK();
-       
+        endASM(); //checks the validity of all the labels and exits simulation whenever an invalid label is detected. 
     end 
 
 
@@ -83,9 +95,16 @@ module Fetch(
 	                   if i want the address of the current instruction. Since each instruction is 32-bits long, it means that:
                         to increment PC, we do PC <= PC + 4 (instead of PC <= PC + 1 as before)
 	               */
-	               if(pc_flag) PC <= PC+4;
+	               //if(pc_flag) PC <= PC+4;
 	               // PC <= PC+1; // the program counter is only incremented if instruction is not SYSTEM aka break
 	               // PC -> index of the current instruction. 
+	               // for jump instructions now we use nextPC
+	               if(pc_flag) begin
+	                   if(jump_flag) begin
+	                       // if we jump use the new nextPC
+	                       PC <= nextPC;
+	                   end else PC <= PC + 4; //go to the next instruction
+	               end
 	               
 	               state <= FETCH_INSTR; // ready for next instruction
 	           end
