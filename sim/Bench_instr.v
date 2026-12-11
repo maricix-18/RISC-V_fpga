@@ -40,7 +40,7 @@ module Bench();
          // instruction decoding
 //         $display("time=%0t PC=%0d instr=%b", $time, uut.PC, uut.instr);
             $display(
-                "time=%0t clkn=%b resetn=%b state=%b fetch_flag=%b pc_flag=%b execute_flag=%b PC=%0d instr=%h jump_flag=%b nextPC=%0d",
+                "time=%0t clkn=%b resetn=%b state=%b fetch_flag=%b pc_flag=%b execute_flag=%b PC=%0d instr=%h jump_flag=%b nextPC=%0d branch_flag=%b",
                 $time,
                 uut.clkn,
                 uut.resetn,
@@ -51,9 +51,10 @@ module Bench();
                 uut.PC,
                 uut.instr,
                 uut.jump_flag,
-                uut.nextPC
+                uut.nextPC,
+                uut.branch_flag
             );
-         if (uut.rdId)   $display("    writeBackData for x1 %b",uut.writeBackData);
+         if (uut.rdId)   $display("    writeBackData for x1 in decimal %d",uut.writeBackData);
           
          if (uut.fetch_flag) begin
              case (1'b1)
@@ -76,10 +77,10 @@ module Bench();
       end
    end
    
-  // End the simulation after 1000 ns.
-    initial begin
-        #1000;
-        $finish;
-    end
+//  // End the simulation after 1000 ns.
+//    initial begin
+//        #1000;
+//        $finish;
+//    end
     
 endmodule

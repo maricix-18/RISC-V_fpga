@@ -14,7 +14,8 @@ module ALU(
     input [31:0] aluIn1, 
     input [31:0] aluIn2, // aluIn1 = rs1, aluIn2 = rs2 or Iimm 
     // !!!! aluin1 and aluin2 without a regiter size fuck up simulation -> Without a width, each input is one bit. 
-    output reg [31:0] aluOut
+    output reg [31:0] aluOut,
+    output reg takeBranch
     );
     
     /*
@@ -43,4 +44,19 @@ funct3 	operation
       endcase
    end
     
+    
+    // BRANCHES operations
+    //aluIn1 is rs1
+   always @(*) begin
+      case(funct3)
+        3'b000: takeBranch = (aluIn1 == rs2);
+        3'b001: takeBranch = (aluIn1 != rs2);
+        3'b100: takeBranch = ($signed(aluIn1) < $signed(rs2));
+        3'b101: takeBranch = ($signed(aluIn1) >= $signed(rs2));
+        3'b110: takeBranch = (aluIn1 < rs2);
+        3'b111: takeBranch = (aluIn1 >= rs2);
+        default: takeBranch = 1'b0;
+      endcase
+    end
+      
 endmodule

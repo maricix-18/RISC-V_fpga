@@ -15,7 +15,8 @@ module Fetch(
     
     // for jump statements
    input [31:0] nextPC,
-   input jump_flag
+   input jump_flag,
+   input branch_flag
 );
         
     // 32 bit intruction set: registers for intr memory  
@@ -44,7 +45,7 @@ module Fetch(
         state = FETCH_INSTR;
         PC = 0;
         instr = 32'b0000000_00000_00000_000_00000_0110011;
-        L0_ = 8;
+        L0_ = 12;
         memPC = 0;
             /* we need to specify with this particular assembler the value of L0 label. 
             as we set the label after the first instruction is points to the beginning of RAM x0 + 4 (one 32 bit word)
@@ -52,12 +53,18 @@ module Fetch(
              then the first time you run the program, it will compute and display the values to be used for the labels. 
               
             */
-        ADD(x0,x0,x0);
-        ADD(x1,x0,x0);
-        Label(L0_); // l0 is 8
-        ADDI(x1,x1,1);
-        JAL(x0,LabelRef(L0_)); // LabelRef() function computes the label's offset relative to the current program counter.
+        ADD(x0,x0,x0); // pc 0
+        ADD(x1,x0,x0); // pc 4
+        ADDI(x2,x0,32); // pc 8 //--> add 0+32 to register x2
+        
+        Label(L0_); 
+        ADDI(x1,x1,1); // pc =12 // increase x1 value from 0
+        
+        BNE(x1,x2,LabelRef(L0_)); //pc = 16// branch if not equal, until x1 is not equal to x2 = 32 --> go branch to Label L0 
+                                  // which as the offset label is 8, we go back one
+        //JAL(x0,LabelRef(L0_)); // LabelRef() function computes the label's offset relative to the current program counter.
         // program doesn t go beyong this point keeps going back one step and increment x1
+        EBREAK();
         ADDI(x1,x1,1);
         ADDI(x1,x1,1);
         ADDI(x1,x1,1);
@@ -100,11 +107,11 @@ module Fetch(
 	               // PC -> index of the current instruction. 
 	               // for jump instructions now we use nextPC
 	               if(pc_flag) begin
-	                   if(jump_flag) begin
+	                   if(jump_flag || branch_flag) begin
 	                       // if we jump use the new nextPC
 	                       PC <= nextPC;
 	                   end else PC <= PC + 4; //go to the next instruction
-	               end
+	                 end
 	               
 	               state <= FETCH_INSTR; // ready for next instruction
 	           end

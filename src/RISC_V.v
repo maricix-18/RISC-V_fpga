@@ -38,7 +38,7 @@ module RISC_V(
    
      // Clock work - Divide clock frequency by 2^21
    Clockworks #( // # - adds a delay
-     .SLOW(24)
+     .SLOW(0)
    )myclockwork(
      .clk(clk),
      .reset(reset),
@@ -60,6 +60,7 @@ module RISC_V(
     // for jump instructions
     wire [31:0] nextPC;
     wire jump_flag;
+    wire branch_flag;
     
     Fetch myfetch (
         .clk(clkn),
@@ -71,7 +72,8 @@ module RISC_V(
         .fetch_flag(fetch_flag),
         .execute_flag(execute_flag),
         .nextPC(nextPC),
-        .jump_flag(jump_flag)
+        .jump_flag(jump_flag),
+        .branch_flag(branch_flag)
     );
 
 /****************************************
@@ -122,6 +124,8 @@ module RISC_V(
     wire [31:0] aluIn2 = isALUreg ? rs2 : Iimm;
     wire [31:0] aluOut;
  
+    wire takeBranch;
+    
     ALU myalu(
     .instr(instr),
     .rs2(rs2),
@@ -130,7 +134,8 @@ module RISC_V(
     .isALUreg(isALUreg),
     .aluIn1(aluIn1),
     .aluIn2(aluIn2),
-    .aluOut(aluOut)
+    .aluOut(aluOut),
+    .takeBranch(takeBranch)
     );
 
 /****************************************
@@ -164,7 +169,14 @@ module RISC_V(
     */
     // reorganise this series to create a jump flag for fetch --> and only increment pc with nextPC if jump, otherwise normal increment
     assign jump_flag = isJAL || isJALR;
-    assign nextPC = isJAL ? Jimm + PC : ((rs1 + Iimm) & 32'hFFFFFFFE); // JALR target address --> clear the lowest address bit
+    assign branch_flag = isBranch && takeBranch;
+    
+    assign nextPC = isJAL ? Jimm + PC : 
+                    isJALR ? ((rs1 + Iimm) & 32'hFFFFFFFE): // JALR target address --> clear the lowest address bit
+                    PC + Bimm ; // branching 
+    
+    // add branches to nextPC
+    
     
     assign pc_flag = execute_flag && !isSYSTEM;
     
@@ -175,7 +187,7 @@ module RISC_V(
 
         if(!resetn) begin 
         // reset registers and leds
-            rs1 <= 32'd0;
+            rs1 <= 32'd0; 
             rs2 <= 32'd0;
             led <= 16'd0;
        

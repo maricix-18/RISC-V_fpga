@@ -8,7 +8,7 @@ module Decode(
     // sends back the decoded instructions
     output isALUreg,
     output isALUimm,
-    output isBranch,
+    output isBranch, // beanches are like jumps but we compare two registers and update PC accordingly
     output isJALR,// jump and link register -->  the current PC can be written to a register 
     output isJAL, // jump and link 
     output isAUIPC,
